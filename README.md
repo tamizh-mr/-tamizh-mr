@@ -35,12 +35,6 @@ ESP32-based automatic lighting system using PIR motion + LDR sensors — turns l
 
 ---
 
-## 📊 GitHub Stats
-
-![Tamilmurugan's GitHub stats](https://github-readme-stats.vercel.app/api?username=tamizh-mr&show_icons=true&theme=default)
-
----
-
 ## 📬 Connect with Me
 
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tamizhhhh07@gmail.com)
